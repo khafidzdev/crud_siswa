@@ -22,11 +22,9 @@ Pastikan perangkat kamu sudah terinstal:
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/username/nama-repo.git
-cd nama-repo
+git clone https://github.com/khafidzdev/crud_siswa.git
+cd crud_siswa
 ```
-
-> Ganti `https://github.com/username/nama-repo.git` dengan URL repository yang sebenarnya.
 
 ---
 
